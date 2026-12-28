@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 602 552" role="img" aria-labelledby="t d">
+<title id="t">How I split fast and slow work</title>
+<desc id="d">Fast path: the interface calls the API, which reads and writes data and answers right away. Slow path: the API puts heavy work on a queue, background workers process it, and they save the result to the same data store.</desc>
+<text x="10" y="32" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#0f7f6f">Fast path: answer now</text>
+<rect x="10" y="50" width="280" height="128" rx="12" fill="#ffffff" stroke="#0f7f6f" stroke-width="2"/>
+<text x="32" y="88" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="600" fill="#1f2a44">Interface</text>
+<text x="32" y="120" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#4a5670">React, Next.js,</text>
+<text x="32" y="148" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#4a5670">React Native</text>
+<rect x="10" y="232" width="280" height="128" rx="12" fill="#ffffff" stroke="#0f7f6f" stroke-width="2"/>
+<text x="32" y="270" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="600" fill="#1f2a44">API</text>
+<text x="32" y="302" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#4a5670">Node.js, .NET,</text>
+<text x="32" y="330" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#4a5670">Spring Boot</text>
+<rect x="10" y="414" width="280" height="128" rx="12" fill="#ffffff" stroke="#0f7f6f" stroke-width="2"/>
+<text x="32" y="452" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="600" fill="#1f2a44">Data</text>
+<text x="32" y="484" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#4a5670">MongoDB, Redis,</text>
+<text x="32" y="512" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#4a5670">SQL Server</text>
+<path d="M150 178V228" fill="none" stroke="#0f7f6f" stroke-width="3"/>
+<path d="M-13 -8L0 0L-13 8" transform="translate(150 228) rotate(90)" fill="none" stroke="#0f7f6f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 360V410" fill="none" stroke="#0f7f6f" stroke-width="3"/>
+<path d="M-13 -8L0 0L-13 8" transform="translate(150 410) rotate(90)" fill="none" stroke="#0f7f6f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="330" y="232" width="262" height="128" rx="12" fill="#ffffff" stroke="#96650f" stroke-width="2"/>
+<text x="352" y="270" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="600" fill="#1f2a44">Queue</text>
+<text x="352" y="302" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#4a5670">RabbitMQ, Kafka,</text>
+<text x="352" y="330" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#4a5670">Hangfire</text>
+<rect x="330" y="414" width="262" height="128" rx="12" fill="#ffffff" stroke="#96650f" stroke-width="2"/>
+<text x="352" y="452" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="600" fill="#1f2a44">Workers</text>
+<text x="352" y="484" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#4a5670">Bulk updates, OCR,</text>
+<text x="352" y="512" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#4a5670">email</text>
+<path d="M290 296H326" fill="none" stroke="#96650f" stroke-width="3"/>
+<path d="M-13 -8L0 0L-13 8" transform="translate(326 296) rotate(0)" fill="none" stroke="#96650f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M461 360V410" fill="none" stroke="#96650f" stroke-width="3"/>
+<path d="M-13 -8L0 0L-13 8" transform="translate(461 410) rotate(90)" fill="none" stroke="#96650f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330 478H294" fill="none" stroke="#96650f" stroke-width="3"/>
+<path d="M-13 -8L0 0L-13 8" transform="translate(294 478) rotate(180)" fill="none" stroke="#96650f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330" y="176" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#96650f">Slow path: work</text>
+<text x="330" y="208" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#96650f">in background</text>
+</svg>
