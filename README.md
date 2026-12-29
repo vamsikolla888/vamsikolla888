@@ -1,89 +1,74 @@
-<!-- Banner: a wide version for desktop and a taller one for phones -->
+<p align="center">
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
-  <img src="./assets/hero.svg" width="100%" alt="Vamsi Krishna Kolla, full stack engineer in Hyderabad, India. Complex systems, made simple. Three tangled threads straighten into three clean lines.">
+  <img src="./assets/hero.svg" width="840" alt="I make slow systems fast. Vamsi Krishna Kolla, full stack engineer in Hyderabad, India. An animation of 300 scattered dots settling into one peacock feather.">
 </picture>
+</p>
 
-# Hi, I'm Vamsi. I make slow systems fast.
-
-I'm a full stack engineer in Hyderabad, India. I build web and mobile products, APIs and background systems, and I have worked on production software since January 2023. My main tools are **React, Node.js, .NET, MongoDB and SQL Server**.
+Hi, I'm Vamsi. I build the screens people use, the APIs behind them, and the background jobs that do the heavy lifting. My main tools are **React, Node.js, .NET, MongoDB and SQL Server**, and I've worked on production software since January 2023.
 
 **[Portfolio](https://vamsikrishnakolla.com)** · **[Case studies](https://vamsikrishnakolla.com/work)** · **[LinkedIn](https://www.linkedin.com/in/vamsikrishnakolla/)**
 
-<!-- PLACEHOLDER: add one personal line here, for example what you enjoy outside work. -->
+<p align="center">
+<img src="./assets/proof-jobs.svg" width="410" alt="300 jobs became one. Up to 300 background jobs per request, cut to a single one.">
+<img src="./assets/proof-api.svg" width="410" alt="A bulk update, lighter. A critical production API improved by about 45%, with bulk MongoDB writes and faster lookups.">
+</p>
 
-## What I work on
+## Things I've built
 
-I build business software end to end: the screens people use, the APIs behind them, and the background jobs that do the heavy lifting. Two results I'm proud of:
+<p align="center">
+<a href="https://backtestbay.vamsikrishnakolla.com"><picture><source media="(max-width: 600px)" srcset="./assets/project-backtestbay-mobile.svg"><img src="./assets/project-backtestbay.svg" width="840" alt="BacktestBay: my own algo trading platform for the Indian stock market. Backtest a strategy, trade it on paper, then go live. Built on the Dhan API. Private code."></picture></a>
+</p>
+<p align="center">
+<a href="https://github.com/vamsikolla888/stock-trading-app"><img src="./assets/project-stocks.svg" width="410" alt="Stock trading app: a mobile app with watchlists, screeners, IPOs, F&amp;O and paper trading. Works offline. React Native and Expo."></a>
+<a href="https://github.com/vamsikolla888/server_monitoring"><img src="./assets/project-monitoring.svg" width="410" alt="Server monitoring: PM2 processes, live file watching and Prometheus metrics in one dashboard. React and Node.js."></a>
+</p>
 
-- Improved a critical bulk-update API by **about 45%** in production, using bulk MongoDB writes and faster lookups.
-- Cut **up to 300 background jobs** per request down to **one**.
+## Case studies
 
-The idea I come back to most is simple: answer the user quickly, and move slow work out of the way.
+The code is private, so each card opens a write-up on my portfolio.
 
+<p align="center">
+<a href="https://vamsikrishnakolla.com/work/practice-management"><img src="./assets/case-dental.svg" width="410" alt="Dental practice system: patients, bookings, prescriptions and billing in one system. I led the backend team."></a>
+<a href="https://vamsikrishnakolla.com/work/opra2-platform"><img src="./assets/case-claims.svg" width="410" alt="Unclaimed property: finds property owed to clients and tracks each claim to payment."></a>
+</p>
+<p align="center">
+<a href="https://vamsikrishnakolla.com/work/document-library"><img src="./assets/case-ocr.svg" width="410" alt="OCR document search: finds the exact page, even inside scanned files."></a>
+<a href="https://vamsikrishnakolla.com/work/inventory-management"><img src="./assets/case-inventory.svg" width="410" alt="Real-time inventory: warns staff before stock runs out or expires."></a>
+</p>
+
+<p align="center">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/flow-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/flow-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-dark.svg">
-  <img src="./assets/flow-light.svg" width="100%" alt="Diagram of two paths. Fast path: the interface calls the API, which uses the data store and answers right away. Slow path: the API sends heavy work to a queue, workers process it in the background and save the result to the same data store.">
+  <source media="(max-width: 600px)" srcset="./assets/tools-mobile.svg">
+  <img src="./assets/tools.svg" width="840" alt="Tools I play, drawn as a five-note flute. Frontend: React, Next.js, TypeScript, JavaScript, Redux Toolkit, Tailwind CSS, Expo. Backend: Node.js, Express, .NET and C#, Python, Django, Java, Spring Boot. Data: MongoDB, SQL Server, PostgreSQL, Redis, Elasticsearch. Messaging: RabbitMQ, Kafka, Socket.IO, Hangfire. Cloud: Docker, Nginx, Linux, GitHub Actions, AWS, Azure.">
 </picture>
+</p>
 
-## Selected projects
+<details>
+<summary><b>Everything above, as plain text</b></summary>
+<br>
 
-### [BacktestBay](https://backtestbay.vamsikrishnakolla.com)
-My own algo trading platform for the Indian stock market, built on the Dhan API. It covers strategy backtesting, paper trading and live trading. *The source code is private.*
+| | |
+|---|---|
+| **Now** | Making BacktestBay simpler to use, and keeping the mobile trading app in step with the web version |
+| **Frontend and mobile** | React, Next.js, Expo, React Native, TypeScript, JavaScript, Redux Toolkit, TanStack Query, Zustand, Tailwind CSS |
+| **Backend** | Node.js, Express, .NET Web API and C#, Java and Spring Boot, Python, Django |
+| **Data and search** | MongoDB, SQL Server, PostgreSQL, Redis, Elasticsearch, Tesseract OCR |
+| **Messaging and real time** | RabbitMQ, Kafka, Socket.IO, WebSockets, Hangfire |
+| **Cloud and delivery** | Docker, Nginx, Linux, GitHub Actions, AWS, Azure |
+| **Projects** | [BacktestBay](https://backtestbay.vamsikrishnakolla.com), [Stock trading app](https://github.com/vamsikolla888/stock-trading-app), [Server monitoring](https://github.com/vamsikolla888/server_monitoring) |
+| **Case studies** | [Dental practice management](https://vamsikrishnakolla.com/work/practice-management), [Unclaimed property platform](https://vamsikrishnakolla.com/work/opra2-platform), [OCR document search](https://vamsikrishnakolla.com/work/document-library), [Real-time inventory](https://vamsikrishnakolla.com/work/inventory-management) |
+| **Education** | B.Tech in Computer Science, Kakinada Institute of Engineering and Technology, 2018 to 2022 |
 
-### [Stock trading app](https://github.com/vamsikolla888/stock-trading-app)
-A mobile app for following Indian markets, with watchlists, screeners, IPOs, F&O and paper trading. It supports offline reads, encrypted storage and biometrics.<br>
-`React Native` `Expo` `TypeScript` `TanStack Query` `Zustand` `Socket.IO`
+</details>
 
-### [Server monitoring](https://github.com/vamsikolla888/server_monitoring)
-A dashboard for looking after a server. It lists PM2 processes, browses and watches files, and collects Prometheus metrics.<br>
-`React` `Redux Toolkit` `Node.js` `Express` `MongoDB` `Elasticsearch`
+<br>
 
-### Case studies
-The code is private, so these links go to write-ups on my portfolio.
-
-- **[Dental practice management](https://vamsikrishnakolla.com/work/practice-management):** patients, appointments, prescriptions and billing in one system. I led the backend team. *Node.js, React, RabbitMQ, Redis*
-- **[Unclaimed property platform](https://vamsikrishnakolla.com/work/opra2-platform):** finds property owed to clients and tracks each claim to payment. *.NET, Node.js, React, SQL Server*
-- **[OCR document search](https://vamsikrishnakolla.com/work/document-library):** finds the exact page, even inside scanned files. *Elasticsearch, Tesseract OCR, Python, Node.js*
-- **[Real-time inventory management](https://vamsikrishnakolla.com/work/inventory-management):** warns staff before stock runs out or expires. *Node.js, React, WebSockets, MongoDB*
-
-## Tools I use
-
-**Frontend and mobile**<br>
-<img src="./assets/icons/react.svg" width="20" height="20" alt=""> <img src="./assets/icons/nextdotjs.svg" width="20" height="20" alt=""> <img src="./assets/icons/expo.svg" width="20" height="20" alt=""> <img src="./assets/icons/typescript.svg" width="20" height="20" alt=""> <img src="./assets/icons/javascript.svg" width="20" height="20" alt=""> <img src="./assets/icons/redux.svg" width="20" height="20" alt=""> <img src="./assets/icons/tailwindcss.svg" width="20" height="20" alt=""><br>
-React, Next.js, Expo, TypeScript, JavaScript, Redux Toolkit, Tailwind CSS
-
-**Backend**<br>
-<img src="./assets/icons/nodedotjs.svg" width="20" height="20" alt=""> <img src="./assets/icons/express.svg" width="20" height="20" alt=""> <img src="./assets/icons/dotnet.svg" width="20" height="20" alt=""> <img src="./assets/icons/springboot.svg" width="20" height="20" alt=""> <img src="./assets/icons/python.svg" width="20" height="20" alt=""> <img src="./assets/icons/django.svg" width="20" height="20" alt=""><br>
-Node.js, Express, .NET Web API and C#, Java and Spring Boot, Python, Django
-
-**Data and search**<br>
-<img src="./assets/icons/mongodb.svg" width="20" height="20" alt=""> <img src="./assets/icons/postgresql.svg" width="20" height="20" alt=""> <img src="./assets/icons/redis.svg" width="20" height="20" alt=""> <img src="./assets/icons/elasticsearch.svg" width="20" height="20" alt=""><br>
-MongoDB, PostgreSQL, Redis, Elasticsearch, SQL Server
-
-**Messaging and real time**<br>
-<img src="./assets/icons/rabbitmq.svg" width="20" height="20" alt=""> <img src="./assets/icons/apachekafka.svg" width="20" height="20" alt=""> <img src="./assets/icons/socketdotio.svg" width="20" height="20" alt=""><br>
-RabbitMQ, Kafka, Socket.IO, Hangfire
-
-**Cloud and delivery**<br>
-<img src="./assets/icons/docker.svg" width="20" height="20" alt=""> <img src="./assets/icons/nginx.svg" width="20" height="20" alt=""> <img src="./assets/icons/linux.svg" width="20" height="20" alt=""> <img src="./assets/icons/githubactions.svg" width="20" height="20" alt=""><br>
-Docker, Nginx, Linux, GitHub Actions, AWS, Azure
-
-## Current focus
-
-- Making BacktestBay simpler and clearer to use.
-- Keeping the mobile trading app in step with the web version.
-
-<!-- PLACEHOLDER: add one thing you are learning right now, for example "Learning: ...". -->
-
-## Education
-
-B.Tech in Computer Science, Kakinada Institute of Engineering and Technology, 2018 to 2022.
-
-## Get in touch
-
-Working on a slow API, a tangled backend or a product that needs building end to end? Message me on **[LinkedIn](https://www.linkedin.com/in/vamsikrishnakolla/)** or through **[my portfolio](https://vamsikrishnakolla.com/#contact)**.
-
-<sub>Artwork made for this profile. Technology icons from <a href="https://simpleicons.org">Simple Icons</a>; all trademarks belong to their owners.</sub>
+<p align="center">
+<a href="https://vamsikrishnakolla.com/#contact">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/contact-mobile.svg">
+  <img src="./assets/contact.svg" width="840" alt="Something slow? Let's fix it. Talk to me.">
+</picture>
+</a>
+</p>
