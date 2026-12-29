@@ -40,7 +40,7 @@ The code is private, so each card opens a write-up on my portfolio.
 <p align="center">
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/tools-mobile.svg">
-  <img src="./assets/tools.svg" width="840" alt="Tools I play, drawn as a five-note flute. Frontend: React, Next.js, TypeScript, JavaScript, Redux Toolkit, Tailwind CSS, Expo. Backend: Node.js, Express, .NET and C#, Python, Django, Java, Spring Boot. Data: MongoDB, SQL Server, PostgreSQL, Redis, Elasticsearch. Messaging: RabbitMQ, Kafka, Socket.IO, Hangfire. Cloud: Docker, Nginx, Linux, GitHub Actions, AWS, Azure.">
+  <img src="./assets/tools.svg" width="840" alt="The tools I know, drawn as a peacock with an open tail. Frontend: React, Next.js, TypeScript, JavaScript, HTML5, CSS, Redux, Tailwind, Bootstrap, Expo, three.js. Backend: Node.js, Express, .NET, C#, Python, Django, Java, Spring Boot, Firebase. Data: MongoDB, SQL Server, PostgreSQL, Redis, Elasticsearch, RabbitMQ, Kafka. Cloud: AWS, Azure, Docker, Linux, GitHub Actions.">
 </picture>
 </p>
 
@@ -51,11 +51,11 @@ The code is private, so each card opens a write-up on my portfolio.
 | | |
 |---|---|
 | **Now** | Making BacktestBay simpler to use, and keeping the mobile trading app in step with the web version |
-| **Frontend and mobile** | React, Next.js, Expo, React Native, TypeScript, JavaScript, Redux Toolkit, TanStack Query, Zustand, Tailwind CSS |
-| **Backend** | Node.js, Express, .NET Web API and C#, Java and Spring Boot, Python, Django |
-| **Data and search** | MongoDB, SQL Server, PostgreSQL, Redis, Elasticsearch, Tesseract OCR |
+| **Frontend and mobile** | React, Next.js, Expo, React Native, TypeScript, JavaScript, HTML5, CSS3, Redux Toolkit, RTK Query, TanStack Query, Zustand, Tailwind CSS, Bootstrap, three.js, GSAP |
+| **Backend** | Node.js, Express, .NET Web API and C#, Java and Spring Boot, Python, Django, Firebase, REST APIs |
+| **Data and search** | MongoDB, Mongoose, SQL Server, PostgreSQL, Prisma, Redis, Elasticsearch, Tesseract OCR |
 | **Messaging and real time** | RabbitMQ, Kafka, Socket.IO, WebSockets, Hangfire |
-| **Cloud and delivery** | Docker, Nginx, Linux, GitHub Actions, AWS, Azure |
+| **Cloud and delivery** | Docker, Nginx, PM2, Linux, Bash, GitHub Actions, Bitbucket Pipelines, AWS, Azure |
 | **Projects** | [BacktestBay](https://backtestbay.vamsikrishnakolla.com), [Stock trading app](https://github.com/vamsikolla888/stock-trading-app), [Server monitoring](https://github.com/vamsikolla888/server_monitoring) |
 | **Case studies** | [Dental practice management](https://vamsikrishnakolla.com/work/practice-management), [Unclaimed property platform](https://vamsikrishnakolla.com/work/opra2-platform), [OCR document search](https://vamsikrishnakolla.com/work/document-library), [Real-time inventory](https://vamsikrishnakolla.com/work/inventory-management) |
 | **Education** | B.Tech in Computer Science, Kakinada Institute of Engineering and Technology, 2018 to 2022 |
@@ -72,3 +72,5 @@ The code is private, so each card opens a write-up on my portfolio.
 </picture>
 </a>
 </p>
+
+<p align="center"><sub>Original artwork. Logos from <a href="https://simpleicons.org">Simple Icons</a> and <a href="https://devicon.dev">Devicon</a>; trademarks belong to their owners.</sub></p>
